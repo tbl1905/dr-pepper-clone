@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Original | 23 Lezzet Bir Arada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #F5E6BE; }
+        .drp-red { background-color: #711324; }
+        .drp-text { color: #711324; }
+        .hero-gradient { background: linear-gradient(180deg, #711324 0%, #4a0c18 100%); }
+        .floating { animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-20px); } 100% { transform: translateY(0px); } }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <section class="hero-gradient min-h-screen flex flex-col justify-center items-center text-center px-6 relative">
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 opacity-20 text-white font-black text-9xl select-none">ORIGINAL</div>
+        
+        <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=500" alt="Soda Can" class="floating w-64 md:w-80 drop-shadow-2xl z-10 mb-8 rounded-2xl">
+        
+        <h1 class="text-white text-5xl md:text-8xl font-black mb-4 z-10 tracking-tighter">SIRADANLIĞI BIRAK.</h1>
+        <p class="text-cream-100 text-yellow-100/80 text-lg md:text-2xl mb-8 max-w-2xl z-10">23 efsanevi lezzetin birleşimi. Başka hiçbir şeye benzemeyen o ikonik tat şimdi bir tık uzağında.</p>
+        
+        <button class="bg-yellow-500 hover:bg-yellow-400 text-maroon-900 font-bold py-4 px-10 rounded-full text-xl transition-all transform hover:scale-105 shadow-xl z-10">
+            ŞİMDİ DENE
+        </button>
+    </section>
+
+    <section class="py-12 bg-white flex overflow-hidden border-y-4 border-maroon-900">
+        <div class="flex space-x-12 animate-pulse font-bold text-2xl drp-text whitespace-nowrap">
+            <span>23 LEZZET</span> • <span>%100 ORİJİNAL</span> • <span>SINIRSIZ ENERJİ</span> • <span>ASLA TAKLİT EDİLEMEZ</span> • <span>23 LEZZET</span> • <span>%100 ORİJİNAL</span>
+        </div>
+    </section>
+
+    <section class="py-20 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-12">
+            <div class="text-center p-8 bg-white rounded-3xl shadow-lg border-b-8 border-red-800">
+                <div class="text-4xl mb-4">🍒</div>
+                <h3 class="font-bold text-xl mb-2 drp-text">Mükemmel Karışım</h3>
+                <p class="text-gray-600">Her yudumda farklı bir notayı keşfet.</p>
+            </div>
+            <div class="text-center p-8 bg-white rounded-3xl shadow-lg border-b-8 border-red-800">
+                <div class="text-4xl mb-4">⚡</div>
+                <h3 class="font-bold text-xl mb-2 drp-text">Anında Tazelik</h3>
+                <p class="text-gray-600">Buz gibi bir ferahlık, maksimum odak.</p>
+            </div>
+            <div class="text-center p-8 bg-white rounded-3xl shadow-lg border-b-8 border-red-800">
+                <div class="text-4xl mb-4">🔥</div>
+                <h3 class="font-bold text-xl mb-2 drp-text">Cesur Ol</h3>
+                <p class="text-gray-600">Kendi kurallarını yazanların tercihi.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="drp-red py-10 text-center text-white">
+        <p class="opacity-70 mb-4">© 2026 The Original Beverage Co. Tüm Hakları Saklıdır.</p>
+        <div class="fixed bottom-6 right-6 z-50">
+            <button class="bg-green-500 hover:bg-green-400 text-white font-black py-3 px-6 rounded-full shadow-2xl flex items-center gap-2">
+                <span>WhatsApp Sipariş</span>
+            </button>
+        </div>
+    </footer>
+
+</body>
+</html>
